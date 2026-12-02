@@ -18,3 +18,4 @@ do
 
     verif_ip "$nume" "$ip" 8.8.8.8
 done
+echo "Student A: milcurobert29"
